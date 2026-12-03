@@ -1,4 +1,4 @@
-// This pgm is for two sets summation numbers only for my system
+// This pgm is for two sets summation numbers only for my system for convenience plzz ignore if you are going through it.
 
 #include<bits/stdc++.h>
 using namespace std;
